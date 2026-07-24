@@ -1,0 +1,10 @@
+[project]
+name = "web-retrieval-for-agents"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "crawl4ai>=0.9.2",
+    "ddgs>=9.14.4",
+]
